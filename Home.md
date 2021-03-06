@@ -1,7 +1,7 @@
 # You wish to contribute to vue-sections
 
 1. Please fork the project
-2. `npm install` to install node modules (if you are using npm v7, run `npm i --legacy-peer-deps` to avoid loading peer deps)
+2. `npm install` to install node modules (⚠️ if you are using npm v7, run `npm i --legacy-peer-deps` to avoid loading peer deps)
 3. `npm run build` to build the library using rollup
 4. If you want to test your changes locally you can run: `npm run serve`
 
