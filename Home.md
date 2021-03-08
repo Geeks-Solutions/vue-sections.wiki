@@ -25,7 +25,7 @@ To test the library you should create a new vue project and set it up:
        "vue-sections": "file://{local_path_of_your_vue_section_project}"
    }
    ```
-   Note: Make sure to run the following command after this adjustment `npm install vue-sections`
+   Note: Make sure to run the following command after this adjustment `npm install @geeks-solutions/vue-sections`
 3. `Library setup`   
 Follow the setup instruction on Readme
 4. `config`  
