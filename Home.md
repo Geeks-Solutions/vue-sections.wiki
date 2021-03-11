@@ -3,7 +3,7 @@
 1. Please fork the project
 2. `npm install` to install node modules (⚠️ if you are using npm v7, run `npm i --legacy-peer-deps` to avoid loading peer deps)
 3. `npm run build` to build the library using rollup
-4. If you want to test your changes locally you can run: `npm run serve`
+4. `npm pack` to generate a tarball similar to what gets uploaded to npmjs
 
 # Setting up a new host project to include the library in dev
 
@@ -22,11 +22,27 @@ To test the library you should create a new vue project and set it up:
 2. `package.json`
    ```
    dependencies:{
-       "vue-sections": "file://{local_path_of_your_vue_section_project}"
+       "vue-sections": "file://{local_path_of_your_vue_section_tarball_generated_on_step_4_above}"
    }
    ```
-   Note: Make sure to run the following command after this adjustment `npm install @geeks-solutions/vue-sections`
+   Note: Make sure to run the following command after this adjustment `npm install`
 3. `Library setup`   
 Follow the setup instruction on Readme
 4. `config`  
 If you want to make adjustments on how project specific components are handled by the library, following the setup to configure the config folder and put components there
+
+# Updating the library and testing your changes
+Then as you are editing the codebase of the library, you have to repeat the following steps:
+
+_On the library_
+
+1. `npm run build`
+2. `npm pack` on the library to generate a new tarball
+
+_On the host project_
+
+3. `rm -rf @geeks-solutions/vue-sections` at the root of the host project, to remove the unpacked library
+4. Delete the entry for @geeks-solutions/vue-sections in the `package-lock.json`
+5. `npm install` to download the new tarball and install it afresh
+
+Then you can test your changes in the host project
