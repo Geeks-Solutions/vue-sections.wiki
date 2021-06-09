@@ -30,7 +30,7 @@ To test the library you should create a new vue project and set it up:
 Follow the setup instruction on Readme.   
 Then make sure to have the library point to Sections' test URL.  
 You do that by supplying the following option to the Vue.use instruction:
-`environment`: `testing`
+`environment`: `testing` (note: the type of the string is important, some dev reported that providing it as `"testing"` didn't work and they had to load it from an env. variable, i.e `app.$env.YOUR_VAR_NAME` in a nuxt project)
 4. `config`  
 If you want to make adjustments on how project specific components are handled by the library, following the setup to configure the config folder and put components there
 
