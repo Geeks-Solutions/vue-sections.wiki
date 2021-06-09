@@ -27,7 +27,10 @@ To test the library you should create a new vue project and set it up:
    ```
    Note: Make sure to run the following command after this adjustment `npm install`
 3. `Library setup`   
-Follow the setup instruction on Readme
+Follow the setup instruction on Readme.   
+Then make sure to have the library point to Sections' test URL.  
+You do that by supplying the following option to the Vue.use instruction:
+`environment`: `testing`
 4. `config`  
 If you want to make adjustments on how project specific components are handled by the library, following the setup to configure the config folder and put components there
 
