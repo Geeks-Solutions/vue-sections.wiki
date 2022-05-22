@@ -49,3 +49,11 @@ _On the host project_
 5. `npm install` to download the new tarball and install it afresh
 
 Then you can test your changes in the host project
+
+# Publish a new version of the library
+
+If you are working on the publication of the library on npm, keep in mind to always run run build before publishing
+```bash
+npm run build
+npm publish
+```
